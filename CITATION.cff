@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use FISHNET-ITS, please cite it as below."
+title: "FISHNET-ITS: a deep-learning taxonomic classifier for fish nuclear ITS2 eDNA metabarcoding"
+version: "1.0.0 (model 20261115)"
+date-released: 2026-12-01
+authors:
+  - family-names: Islam
+    given-names: Sk Injamamul
+    affiliation: Canadian Rivers Institute, University of Prince Edward Island
+  - family-names: Steeves
+    given-names: Royce
+    affiliation: Fisheries and Oceans Canada
+  - family-names: van den Heuvel
+    given-names: Michael
+    affiliation: Canadian Rivers Institute, University of Prince Edward Island
+repository-code: "https://github.com/SkInjamamulIslam/FISHNET-ITS"
+doi: "10.5281/zenodo.24727667"
+license: MIT

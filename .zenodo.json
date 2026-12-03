@@ -1,0 +1,13 @@
+{
+  "title": "FISHNET-ITS v1.0.0: trained models, reference database and benchmarks (model 20261115)",
+  "upload_type": "software",
+  "description": "Ten-fold CNN ensemble (k = 8 FCGR) for taxonomic classification of fish nuclear ITS2 amplicons (ITS2_for1 / ITS2_Anad_rev2 and ITS2_for1 / ITS2_28S2_RADS), with the taxonomy tree, the 50/50 full-amplicon plus read-window training reference (10,348 records, 5,160 species, 2,057 fish species) and the field benchmark against an RDP classifier on 8,701 eDNA OTUs from Atlantic Canada.",
+  "creators": [
+    {"name": "Islam, Sk Injamamul", "affiliation": "Canadian Rivers Institute, University of Prince Edward Island"},
+    {"name": "Steeves, Royce", "affiliation": "Fisheries and Oceans Canada"},
+    {"name": "van den Heuvel, Michael", "affiliation": "Canadian Rivers Institute, University of Prince Edward Island"}
+  ],
+  "keywords": ["eDNA", "metabarcoding", "ITS2", "fish", "deep learning", "CNN", "FCGR", "taxonomic classification", "Alewife", "Alosa"],
+  "license": "MIT",
+  "access_right": "open"
+}

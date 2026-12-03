@@ -3,14 +3,8 @@
 Deep-learning taxonomic classifier for fish nuclear **ITS2** eDNA metabarcoding, built with the same architecture and workflow as [FISHNET-META](https://github.com/SkInjamamulIslam/FISHNET-META) (12S): sequences are converted to frequency chaos game representation (FCGR) k-mer images and classified by a multi-output CNN with one softmax head per rank (kingdom to species). Ten models (one per cross-validation fold) are averaged at prediction time, and labels are decoded hierarchically with a probability threshold so that low-confidence ranks are reported as `Unclassified` instead of being forced.
 
 Developed for Fisheries and Oceans Canada (DFO) to identify Alewife (*Alosa pseudoharengus*) and other diadromous and freshwater fishes in Atlantic Canada from ITS2 amplicon reads.
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24727667.svg
-        
-        )](https://doi.org/10.5281/zenodo.24727667
-        
-        )
-
----
+Zenodo Link:
+https://doi.org/10.5281/zenodo.24727667
 
 ## Marker and primers
 

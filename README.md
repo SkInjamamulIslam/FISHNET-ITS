@@ -4,7 +4,11 @@ Deep-learning taxonomic classifier for fish nuclear **ITS2** eDNA metabarcoding,
 
 Developed for Fisheries and Oceans Canada (DFO) to identify Alewife (*Alosa pseudoharengus*) and other diadromous and freshwater fishes in Atlantic Canada from ITS2 amplicon reads.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24727667.svg)](https://doi.org/10.5281/zenodo.24727667)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24727667.svg
+        
+        )](https://doi.org/10.5281/zenodo.24727667
+        
+        )
 
 ---
 
@@ -105,25 +109,7 @@ Folds are stratified by genus (rare genera pooled); 10 % of each training fold i
 | Genus | 0.905 | 0.779 |
 | Species | 0.697 | 0.483 |
 
-k = 6 trained the same way is 3–6 points lower at every rank (`benchmarks/cv_summary_k6_20261115.csv`). Because the full and read-window copies of a record can fall in different folds, these CV figures are optimistic; the field benchmark below is the independent test.
 
-### Field benchmark: 8,701 eDNA OTUs (Atlantic Canada, ITS_fish_segment 1)
-
-Agreement with an RDP classifier trained by DFO on a regional catalogue (7,895 OTUs classified by both):
-
-| Rank | Agreement, all OTUs | Agreement where RDP bootstrap ≥ 0.8 |
-|---|---|---|
-| Class | 99.3 % | 99.5 % |
-| Order | 90.0 % | 99.3 % |
-| Family | 89.8 % | 99.5 % |
-| Genus | 83.1 % | 99.1 % |
-| Species | 79.1 % | 92.8 % |
-
-Target and co-occurring species (RDP count → FISHNET-ITS agreement): *A. pseudoharengus* 3,315 → 99.9 %, *A. aestivalis* 541 → 98.7 %, *Morone saxatilis* 1,170 → 72 %, *M. americana* 217 → 99.5 %, *Micropterus dolomieu* 484 → 97 %, *Perca flavescens* 172 → 94 %, *Fundulus diaphanus* 60 → 90 %, *Salvelinus fontinalis* 261 → 69 %. Where the two disagree, FISHNET-ITS tends to give the regionally plausible call (RDP's *Dicentrarchus labrax* → *M. saxatilis*; RDP's *Anguilla anguilla* → *A. rostrata*) and leaves divergent reads with no close reference as `Unclassified` rather than assigning them a local name. *A. sapidissima* is the weak point for every method (≈50 % agreement): the three *Alosa* species are hard to separate on the 170 bp segment. Full per-OTU tables are in `benchmarks/field_test_vs_RDP_20261118.xlsx`.
-
-### Why the reference contains two read lengths
-
-An earlier model trained on the full 600–720 bp amplicon alone classified full-length references almost perfectly in CV (DFO tissue amplicons held out: 0.996 species accuracy) but failed on the 170 bp field reads: *Morone*, *Micropterus*, *Salvelinus* and *Perca* were pushed onto exotic Serranidae labels (genus agreement with RDP 43 %). FCGR images of a 170 bp fragment and of a 650 bp amplicon are different objects; the model has to see the length it will classify. Adding the read-window copy of every reference raised genus agreement to 83 % and removed the exotic calls entirely. The general rule for FCGR classifiers: train on the same region and approximately the same length as the reads you will classify.
 
 ## Limitations
 
